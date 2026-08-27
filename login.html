@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+   <center>
+    <h1>Login</h1>
+        <form action="success.html">
+            <label for="username"><b>Username:</b></label>
+            <input type="text" id="username" name="username" placeholder="email id" pattern="[a-z]+[0-9]+@(yahoo|gmail|outlook|)+\.(com|org|at|in|env|gov|co)" required>
+            <br><br>
+            <label for="password"><b>Password:</b></label>
+            <input type="password" id="password" name="password" placeholder="password" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" required>
+            <br><br>
+            <input type="submit" value="Login" >
+            <br><br>
+            <br><br>
+            <table cellspacing="10">
+                <tr>
+                    <td><input type="button" value="Sign Up" onclick="window.location.href='signup.html'"></td>
+                    <td width="50%"></td>
+                    <td><input type="button" value="Forget Password" onclick="window.location.href='forget.html'"></td>
+                </tr>
+            </table>
+        </form>
+   </center>
+</body>
+</html>

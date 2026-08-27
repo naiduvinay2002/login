@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forget Password</title>
+</head>
+<body>
+    <center>
+        <h1>Forget Password</h1>
+        <form action="login.html">
+            <label for="username"><b>Username:</b></label>
+            <input type="text" id="username" name="username" placeholder="email id" pattern="[a-z]+[0-9]+@(yahoo|gmail|outlook|)+\.(com|org|at|in|env|gov|co)" required>
+            <br><br>
+            <label for="new_password"><b>New Password:</b></label>
+            <input type="password" id="new_password" name="new_password" placeholder="new password" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" required>
+            <br><br>
+            <label for="confirm_new_password"><b>Confirm New Password:</b></label>
+            <input type="password" id="confirm_new_password" name="confirm_new_password" placeholder="confirm new password" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" required>
+            <br><br> 
+            <input type="submit" value="Reset Password">
+        </form>
+    </center>
+    
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Page</title>
+</head>
+<body>
+    <center>
+        <h1>Sign Up</h1>
+        <form action="login.html">
+            <label for="name"><b>Name:</b></label>
+            <input type="text" id="name" name="name" placeholder="name" required>
+            <br><br>
+            <label for="phone"><b>Phone Number:</b></label>
+            <input type="text" id="phone" name="phone" placeholder="phone number" required>
+            <br><br>
+            <label for="gender"><b>Gender:</b></label>
+            <select id="gender" name="gender" required>
+                <option value="">Select Gender</option>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+            <br><br>
+            <label for="username"><b>Username:</b></label>
+            <input type="text" id="username" name="username" placeholder="email id" pattern="[a-z]+[0-9]+@(yahoo|gmail|outlook|)+\.(com|org|at|in|env|gov|co)" required>
+            <br><br>
+            <label for="password"><b>Password:</b></label>
+            <input type="password" id="password" name="password" placeholder="password" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" required>
+            <br><br>
+            <label for="confirm_password"><b>Confirm Password:</b></label>
+            <input type="password" id="confirm_password" name="confirm_password" placeholder="confirm password" pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*[0-9])(?=.*[!@#$%^&*]).{8,}" required>
+            <br><br> 
+            <input type="submit" value="Create Account" >
+        </form>
+    </center>
+</body>
+</html>
